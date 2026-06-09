@@ -1,0 +1,1 @@
+export { assetDescription } from './asset';
